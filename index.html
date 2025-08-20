@@ -1,24 +1,239 @@
-<!-- 
-HTML Template for Missions, delete and replace with mission HTML
--->
+
 <!DOCTYPE html>
-<html lang="en">
-
+<html lang="es">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <link rel="stylesheet" href="style.css" />
-  <title>Gnius Club</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Playbook - Preescolar Sesión 20 de 22</title>
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" integrity="sha512-9usAa10IRO0HhonpyAIVpjrylPvoDwiPUiKdWk5t3PyolY1cOd4DSE0Ga+ri4AuTroPR5aQvXU9xC6qOPnzFeg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
 </head>
-
 <body>
-  <h1>
-    Playbook HTML Placeholder Template
-  </h1>
-  <p>
-    Replace with actual playbook code.
-  </p>
-  <script src="script.js"></script>
+<header>
+<h1><span class="book-icon">📋</span> <strong>Playbook Sesión 20 de 22 Kínder</strong></h1>
+<div class="header-widgets">
+<div class="timer-container">
+<span id="timer">⏱️ 00:00</span>
+<button id="startStop">Start</button>
+<button id="reset">Reset</button>
+</div>
+<div class="theme-toggle">
+<i class="fas fa-sun"></i>
+<label class="switch">
+<input type="checkbox" id="theme-toggle-input">
+<span class="slider round"></span>
+</label>
+<i class="fas fa-moon"></i>
+</div>
+</div>
+</header>
+<div class="main-container">
+<aside class="activity-list">
+<h2>Actividades</h2>
+<ul>
+<li><a href="#activity-0">📝</a></li>
+<li><a href="#activity-1">1</a></li>
+<li><a href="#activity-2">2</a></li>
+<li><a href="#activity-3">3</a></li>
+<li><a href="#activity-4">4</a></li>
+</ul>
+<div class="sidebar-info">
+<p>💡 Cada actividad está diseñada para ser lúdica y captar la atención de los más pequeños.</p>
+<p>⏱️ Los tiempos son una guía. Sé flexible y adáptate al ritmo del grupo.</p>
+</div>
+</aside>
+<main class="content">
+<div class="progress-bar">
+<div class="progress"></div>
+</div>
+<button id="toggle-dialogues">Mostrar todos los diálogos</button>
+<div class="activity-card" id="activity-0">
+<h2><span class="book-icon">📝</span> De un Vistazo: Misión: El Gran Escape de los Bugs</h2>
+<p class="overview-subtitle">Resumen rápido de objetivos, materiales y preparación para esta aventura de aprendizaje.</p>
+<div class="overview-table-container">
+<table>
+<thead>
+<tr>
+<th style="width: 50%;">Objetivos, Tácticas y Entregable</th>
+<th style="width: 50%;">Materiales Específicos y Preparación Previa</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>
+<strong>Objetivos de Aprendizaje:</strong>
+<ul>
+<li>Aplicar habilidades de depuración en escenarios más desafiantes.</li>
+<li>Fomentar la colaboración para resolver problemas complejos.</li>
+<li>Desarrollar la perseverancia.</li>
+</ul>
+<strong>Secuencia Didáctica de la Misión:</strong>
+<ul>
+<li>⚡ Actividad 1: Bienvenida y Calentamiento Cerebral</li>
+<li>⚡ Actividad 2: Planteamiento del Reto y Cuento</li>
+<li>⚡ Actividad 3: ¡Manos a la Obra! (Actividad Principal)</li>
+<li>⚡ Actividad 4: Puesta en Común y Cierre de la Misión</li>
+</ul>
+<strong>Entregable Clave:</strong>
+<ul>
+<li>Kinderbot navegando con éxito el laberinto tras corregir múltiples errores en su secuencia de programación.</li>
+</ul>
+</td>
+<td>
+<strong>Materiales Específicos:</strong>
+<ul>
+<li>Kinderbot.</li>
+<li>Mapas complejos con múltiples caminos y obstáculos.</li>
+<li>Sets de tarjetas GCS con 2 o más "pitfalls".</li>
+</ul>
+<strong>Preparación Previa para ESTA Sesión:</strong>
+<ol>
+<li><strong>Revisión de Materiales:</strong> Asegurar que todos los materiales estén completos, limpios y listos para ser repartidos.</li>
+<li><strong>Preparación del Espacio:</strong> Organizar el aula para facilitar la actividad (círculo en el suelo, mesas de trabajo, espacio para moverse).</li>
+<li><strong>Familiarización:</strong> Leer el playbook completo para entender el flujo narrativo, los diálogos y las transiciones. Tener clara la historia o el reto que se presentará.</li>
+</ol>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+<div class="activity-card" id="activity-1">
+<h2>⚡ Actividad 1: ¡Alerta Roja: Invasión de Bugs! ⏰ 5 min</h2>
+<p>Preparamos nuestras mentes para una misión de depuración extrema y damos la bienvenida a nuestros valientes programadores.</p>
+<div class="steps">
+<div class="step-card">
+<div class="step-content">
+<h3>Paso 1: Reunión de Emergencia y Diapositiva 1 ⏰ 3 min</h3>
+<p>Reúne al equipo en un círculo, preferiblemente en el suelo, para generar un ambiente de cercanía y atención. Con voz de alarma y entusiasmo, presenta la situación de emergencia. (Proyectar Diapositiva 1: Una imagen de Kinderbot en apuros o una alerta de sistema con íconos de error parpadeantes).</p>
+</div>
+<div class="collapsible">
+<button type="button" class="collapsible-button">Diálogo Sugerido</button>
+<div class="collapsible-content">
+<p class="dialogue assistant">¡Atención, atención, equipo de depuradores de élite! ¡Tenemos una emergencia de proporciones robóticas! ¡Miren la pantalla! (Señala la proyección). ¡Parece que nuestros sistemas de programación han sido invadidos por unos pequeños, escurridizos y muy traviesos 'pitfalls'! ¡Son como pequeños bichitos que se esconden en nuestras instrucciones y hacen que Kinderbot no se mueva como debería! ¿Están listos para esta misión de rescate? ¡Necesito a mis expertos en encontrar y atrapar 'bugs'!</p>
+</div>
+</div>
+</div>
+<div class="step-card">
+<div class="step-content">
+<h3>Paso 2: ¿Qué son los 'Pitfalls'? y Diapositiva 2 ⏰ 2 min</h3>
+<p>Explica de forma sencilla qué es un 'pitfall' o 'bug' utilizando ejemplos visuales o gestos que los niños puedan entender (un camino equivocado, un juguete que no funciona bien). Anima a los niños a pensar en pequeños errores que puedan ocurrir en su día a día. (Proyectar Diapositiva 2: Una imagen amigable de un 'bug' como un personaje divertido, o un Kinderbot confundido con un camino roto en su pantalla).</p>
+</div>
+<div class="collapsible">
+<button type="button" class="collapsible-button">Diálogo Sugerido</button>
+<div class="collapsible-content">
+<p class="dialogue assistant">Un 'pitfall' o 'bug' es como un pequeño error en las instrucciones que le damos a Kinderbot. Es como si le dijéramos "gira a la derecha", pero en realidad queríamos decir "gira a la izquierda" y Kinderbot se choca. O como si en un dibujo, se nos olvidara una línea muy importante y el dibujo no se ve completo. ¡Ay, no! Nuestra misión hoy es encontrar todos esos 'bugs' escondidos para que Kinderbot pueda hacer su trabajo perfectamente. ¡Ustedes son los detectives de los 'bugs'! ¿Quién está listo para ser un super detective de 'bugs'?</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="activity-card" id="activity-2">
+<h2>⚡ Actividad 2: ¡El Desafío del Laberinto! ⏰ 0 min</h2>
+<p>El Kinderbot necesita nuestra ayuda para escapar de un laberinto lleno de errores. ¡Es hora de un briefing rápido!</p>
+<div class="steps">
+<div class="step-card">
+<div class="step-content">
+<h3>Paso 1: Presentación del Laberinto y Diapositiva 3 ⏰ 0 min</h3>
+<p>Muestra el mapa del laberinto a los niños, ya sea físicamente o proyectado, explicando brevemente su complejidad y los obstáculos (muros, rocas, etc.). Haz énfasis en que Kinderbot está atrapado en el punto de inicio y necesita una secuencia de programación perfecta para llegar a la salida. (Proyectar Diapositiva 3: Una imagen clara y atractiva del laberinto complejo con el Kinderbot en el punto de inicio y la meta claramente marcada).</p>
+</div>
+<div class="collapsible">
+<button type="button" class="collapsible-button">Diálogo Sugerido</button>
+<div class="collapsible-content">
+<p class="dialogue assistant">¡Miren esto, superprogramadores! (Señala la Diapositiva 3 o el mapa físico). Este es el 'Laberinto de los Bugs', y nuestro amigo Kinderbot está justo aquí, atrapado en la entrada. Su objetivo es llegar hasta la salida, ¡que está al otro lado! Pero el laberinto está lleno de curvas, obstáculos y caminos que parecen correctos, ¡pero no lo son! ¡Necesitamos que Kinderbot siga las instrucciones correctas para no perderse ni chocar!</p>
+</div>
+</div>
+</div>
+<div class="step-card">
+<div class="step-content">
+<h3>Paso 2: El Programa con 'Bugs' y Diapositiva 4 ⏰ 0 min</h3>
+<p>Presenta el set de tarjetas GCS que contiene el programa con múltiples errores. Explica que la misión es encontrar *todos* los errores, no solo uno, para que Kinderbot pueda completar su recorrido. (Proyectar Diapositiva 4: Una secuencia de tarjetas GCS con los 'bugs' visualmente marcados con una 'X' o un signo de interrogación, sin revelar la solución, solo para ejemplificar). Luego, muestra las tarjetas físicas.</p>
+</div>
+<div class="collapsible">
+<button type="button" class="collapsible-button">Diálogo Sugerido</button>
+<div class="collapsible-content">
+<p class="dialogue assistant">Y aquí está el gran problema: (Muestra la Diapositiva 4 y luego las tarjetas físicas). ¡Este es el programa que Kinderbot tiene que seguir! Parece que tiene todas las instrucciones, pero ¡oh, sorpresa! Hay pequeños 'bugs' escondidos en estas tarjetas. Si no los encontramos y los corregimos, Kinderbot se chocará o se perderá para siempre en el laberinto. Su misión es encontrar y corregir CADA UNO de esos 'pitfalls' para que Kinderbot pueda ser libre. ¡Vamos a crear un ambiente de 'sala de escape' para sentir la adrenalina de esta misión secreta y divertida!</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="activity-card" id="activity-3">
+<h2>⚡ Actividad 3: ¡Desbugueando el Laberinto! ⏰ 30 min</h2>
+<p>En equipos, nuestros pequeños genios depuradores trabajarán juntos para encontrar y corregir cada error en el programa de Kinderbot.</p>
+<div class="steps">
+<div class="step-card">
+<div class="step-content">
+<h3>Paso 1: Formando Equipos de Rescate y Diapositiva 5 ⏰ 5 min</h3>
+<p>Divide a los niños en pequeños equipos (2-3 niños por equipo es ideal para la colaboración). Entrega a cada equipo un mapa del laberinto, un Kinderbot y el set de tarjetas GCS con los 'bugs'. Explica la importancia de la colaboración y la comunicación activa entre los miembros del equipo. (Proyectar Diapositiva 5: Imágenes de niños colaborando en un equipo, compartiendo ideas, o un icono de "Trabajo en Equipo: ¡Juntos somos más fuertes!").</p>
+</div>
+<div class="collapsible">
+<button type="button" class="collapsible-button">Diálogo Sugerido</button>
+<div class="collapsible-content">
+<p class="dialogue assistant">¡Es hora de formar equipos de rescate! Cada escuadrón tendrá su propio mapa del laberinto, su Kinderbot, y sus tarjetas de programación con 'bugs'. Recuerden, ¡la comunicación es CLAVE! Hablen entre ustedes, compartan sus ideas, escuchen las de sus compañeros. ¡Dos o tres cabezas piensan mejor que una para atrapar a esos 'bugs'! ¡Vamos a poner un cronómetro para sentir la emoción de esta misión! ¡Piensen como detectives y programadores, juntos!</p>
+</div>
+</div>
+</div>
+<div class="step-card">
+<div class="step-content">
+<h3>Paso 2: ¡La Caza del Bug Comienza! y Diapositiva 6 ⏰ 10 min</h3>
+<p>Guía a los equipos para que comiencen a probar la secuencia de programación que tienen. Anímalos a observar con mucha atención dónde Kinderbot se desvía, se detiene o no sigue el camino esperado. Recuérdales el proceso de depuración: 1. Observar dónde falló Kinderbot, 2. Identificar el error en las tarjetas, 3. Probar una solución. (Proyectar Diapositiva 6: Una secuencia de tarjetas GCS con un error obvio y una pregunta como "¿Qué pasó aquí? ¿Cuál tarjeta tiene el 'bug'?").</p>
+</div>
+<div class="collapsible">
+<button type="button" class="collapsible-button">Diálogo Sugerido</button>
+<div class="collapsible-content">
+<p class="dialogue assistant">¡Manos a la obra, superhéroes de la programación! Primero, coloquen las tarjetas en el orden que creen que Kinderbot debe seguir para empezar. Ahora, ¡observen con atención! ¿A dónde va Kinderbot? ¿Y a dónde *debería* ir según el mapa? Si Kinderbot se choca o no avanza por el camino correcto, ¡eso es una pista muy grande! ¡Hay un 'bug' cerca! ¿Qué 'bug' creen que es el primero? Muevan las tarjetas, prueben una y otra vez. ¡Cada error que encuentran es una victoria para Kinderbot!</p>
+</div>
+</div>
+</div>
+<div class="step-card">
+<div class="step-content">
+<h3>Paso 3: Depuración en Acción: Persistencia y Diapositiva 7 ⏰ 15 min</h3>
+<p>Circula entre los equipos, ofreciendo apoyo y haciendo preguntas que los guíen sin dar la solución directamente. Fomenta la perseverancia y la discusión constructiva dentro del equipo. Si un equipo se frustra, recuérdales el objetivo y la importancia de no rendirse, animándolos a probar nuevas ideas. (Proyectar Diapositiva 7: Un Kinderbot que ha superado un obstáculo con éxito o un icono de "¡No te rindas! Sigue intentándolo, ¡lo lograrás!").</p>
+</div>
+<div class="collapsible">
+<button type="button" class="collapsible-button">Diálogo Sugerido</button>
+<div class="collapsible-content">
+<p class="dialogue assistant">¡Excelente trabajo, detectives de código! ¿Qué otras opciones tenemos si esta tarjeta no funciona? ¿Qué pasa si la giramos? ¿O si cambiamos el orden de estas dos? ¡Recuerden que los 'bugs' son escurridizos, pero ustedes son más inteligentes! Si se sienten un poco frustrados, ¡es normal! Los mejores programadores siguen intentándolo hasta que lo logran. ¡No se rindan! ¡Sigan así, exploradores de código, están muy cerca!</p>
+<p class="dialogue assistant">Consejo para el maestro: Si un equipo está estancado, pregúntales: "¿Cómo se vería el camino de Kinderbot si no hubiera ningún 'bug'?" o "¿Dónde creen que está el Kinderbot en este momento en el mapa y qué debería hacer a continuación?".</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="activity-card" id="activity-4">
+<h2>⚡ Actividad 4: ¡Misión Cumplida: Celebrando a los Héroes! ⏰ 5 min</h2>
+<p>Compartimos nuestros logros, celebramos el éxito de nuestra misión de depuración y felicitamos a nuestros valientes programadores.</p>
+<div class="steps">
+<div class="step-card">
+<div class="step-content">
+<h3>Paso 1: Compartiendo Estrategias y Diapositiva 8 ⏰ 3 min</h3>
+<p>Reúne a todos los equipos en un círculo o frente a la pantalla. Invita a cada equipo (o a algunos, si el tiempo es limitado) a mostrar cómo su Kinderbot logró salir del laberinto, explicando brevemente qué errores encontraron y cómo los corrigieron en equipo. Fomenta que se aplaudan mutuamente. (Proyectar Diapositiva 8: Un Kinderbot celebrando la salida del laberinto, un camino despejado, o un gráfico de "¡Lo Logramos!").</p>
+</div>
+<div class="collapsible">
+<button type="button" class="collapsible-button">Diálogo Sugerido</button>
+<div class="collapsible-content">
+<p class="dialogue assistant">¡Increíble, equipo! ¡Misión de depuración cumplida! ¡Estoy tan orgulloso de ustedes! Ahora, ¿quién quiere compartir cómo su Kinderbot logró escapar del laberinto? ¡Demuéstrennos cómo lo hicieron! ¿Cuál fue el 'bug' más difícil de encontrar para su equipo? ¿Y cómo lo resolvieron JUNTOS? ¡Felicidades, son unos verdaderos genios de la depuración! ¡Un aplauso para este equipo!</p>
+</div>
+</div>
+</div>
+<div class="step-card">
+<div class="step-content">
+<h3>Paso 2: ¡Los Mejores Depuradores del Universo! y Diapositiva 9 ⏰ 2 min</h3>
+<p>Felicita calurosamente a todos los participantes por su perseverancia, su excelente trabajo en equipo y sus habilidades para resolver problemas. Refuerza los objetivos de aprendizaje logrados, destacando su capacidad para superar desafíos. (Proyectar Diapositiva 9: Un diploma de "Super Depurador" o una medalla virtual para todos, con un mensaje de felicitación y agradecimiento).</p>
+</div>
+<div class="collapsible">
+<button type="button" class="collapsible-button">Diálogo Sugerido</button>
+<div class="collapsible-content">
+<p class="dialogue assistant">¡NINGÚN BUG ES RIVAL PARA USTEDES! ¡Son los mejores depuradores de la ciudad, del país, ¡del universo entero! Su perseverancia al no rendirse ante los 'bugs' y su increíble trabajo en equipo son impresionantes. ¡Hoy demostraron que son capaces de resolver cualquier reto, por difícil que parezca! ¡Miren la pantalla! (Señala la Diapositiva 9). ¡Todos ustedes son Super Depuradores! ¡Un aplauso ENORME y una gran felicitación para cada uno de ustedes, superprogramadores!</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</main>
+</div>
+<script src="script.js"></script>
 </body>
-
 </html>
